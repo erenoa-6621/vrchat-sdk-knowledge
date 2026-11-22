@@ -4,6 +4,67 @@ VRChat SDK & Modular Avatar ナレッジベースの週次更新記録。
 
 ---
 
+## 2026-11-22
+
+### VRChat SDK（公式ドキュメント確認）
+
+- **SDK 3.10.6（安定版）**: 前回から変更なし（2026-10-30リリース済み）
+- PhysBoneページ（最終更新 2026-10-30）: 新規変更なし
+- Contacts（最終更新 2026-10-24）: 新規変更なし
+- Constraints（最終更新 2026-09-28）: 変更なし
+- Playable Layers: 変更なし
+- Animator Parameters: 変更なし
+- 出典: https://creators.vrchat.com/releases/
+
+### Modular Avatar（公式ドキュメント確認）
+
+- **v1.19.0（安定版）リリース**: 2026-11-18（前回 v1.18.7 からメジャーアップデート）
+
+  #### 新コンポーネント
+  - **MA Reactive Move**: 条件に応じて、あるオブジェクトのワールド位置・回転・スケールを別のオブジェクトに合わせるコンポーネント
+
+  #### 新機能・強化
+  - **MA Parameters** が ExpressionsParameter の「Advanced option」に対応
+  - **MA Parameters** プレフィックス機構が Contact Receiver の高度なパラメータに対応
+  - **MA Rename Collision Tags** が collision tag 用のAnimatorパラメータを自動リネームに対応
+  - **MA Menu Item** がExpression パラメータのデフォルト値を上書きする場合に警告を表示
+
+  #### 修正
+  - 無効化された MA Menu Installer がメニューをインストールしてしまう問題
+  - 同じパラメータの暗黙的な宣言が先に検出されると明示的なデフォルト値が失われる問題
+  - Reactive Component のプレビューがデフォルト値や階層固有のパラメータ名を無視する問題
+  - `MA Global Collider` が指のボーンを流用する前に VRChat PhysBone のグローバル衝突コライダーを優先利用するように
+  - 条件で駆動される `Mesh Cutter` と `Shape Changer`（削除モード）が VRChat 上で効果を持たない問題
+  - `MA Scale Adjuster` Inspector で値を貼り付けた際に子オブジェクトの位置が更新されない問題
+  - `Vertex Filter - By Mask` が3次元以上のUVチャンネルで動作しない問題
+
+  #### 重要な変更点（互換性）
+  - **Reactive Components を blend tree 方式に再設計**: Animatorの性能が向上。同じトリガーに対して異なるRCが異なるタイミングで反応する問題も修正。ただし反応タイミングが若干変わる可能性あり
+  - **VRCFury互換性注意**: VRCFury 1.1373 より古いバージョンとは共存できない。**MAを更新する前にVRCFuryを更新すること**
+
+  - 出典: https://modular-avatar.nadena.dev/docs/changelog
+
+### コミュニティTips
+
+- 新規の有用なTipsは確認できず（検索結果は既存エントリと重複のみ）
+
+### 更新ファイル一覧
+
+- `community/tips-tools.md`: バージョンテーブルをSDK 3.10.6・MA 1.19.0に更新、SDK 3.10.6新機能行・MA v1.19.0行を追加、最終更新日を2026-11-22に更新
+- `modular-avatar/overview.md`: MA Reactive Moveをリアクティブ系コンポーネント一覧に追加、最終更新日を2026-11-22に更新
+- `community/CHANGELOG.md`: 2026-11-22 エントリを追加
+
+### 確認済み・変更なし
+
+- VRChat SDK 3.10.6（安定版）: 変更なし
+- PhysBone仕様（Version 1.0/1.1、グローバルコライダー含む）: 変更なし
+- Contacts仕様（Advanced Parameters・Material Contacts含む）: 変更なし
+- Constraints仕様（Smoothing Factor含む）: 変更なし
+- Playable Layers仕様: 変更なし
+- Animator Parameters（UserEyeTracking・UserFaceTracking含む）: 変更なし
+
+---
+
 ## 2026-11-15
 
 ### VRChat SDK（公式ドキュメント確認）

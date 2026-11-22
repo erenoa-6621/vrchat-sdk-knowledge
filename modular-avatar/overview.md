@@ -1,6 +1,6 @@
 # Modular Avatar 概要
 
-最終更新: 2026-09-06  
+最終更新: 2026-11-22  
 公式: https://modular-avatar.nadena.dev/  
 GitHub: https://github.com/bdunderscore/modular-avatar  
 作者: bd_ (nadena.dev)
@@ -96,6 +96,7 @@ VRChat SDK ビルド
 | [MA Shape Changer](components/reactive.md#shape-changer) | BlendShapeを変更 |
 | [MA Material Setter](components/reactive.md#material-setter) | マテリアルを変更 |
 | [MA Material Swap](components/reactive.md#material-swap) | マテリアルを別のものに差し替え |
+| [MA Reactive Move](components/reactive.md#reactive-move) | 条件に応じて、あるオブジェクトのワールド位置・回転・スケールを別のオブジェクトに合わせる（v1.19.0+） |
 
 ### 外観・メッシュ系
 
