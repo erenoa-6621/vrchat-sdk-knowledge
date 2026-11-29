@@ -1,6 +1,6 @@
 # 便利ツール・アセット情報
 
-最終更新: 2026-11-22
+最終更新: 2026-11-29
 
 VRChatアバター制作を効率化するコミュニティツールとその用途。
 
@@ -587,11 +587,11 @@ Unity側ツール（Meshia等）で削減しきれない場合、Blenderで直�
 
 ## バージョン・互換性情報
 
-| 項目 | 現在の状況（2026-11-22時点） |
+| 項目 | 現在の状況（2026-11-29時点） |
 |------|---------------------------|
 | 推奨Unity | 2022.3.x LTS |
 | SDKバージョン（安定） | **3.10.6（2026-10-30リリース）** |
-| Modular Avatarバージョン（安定） | **1.19.0（2026-11-18リリース）** |
+| Modular Avatarバージョン（安定） | **1.19.1（2026-11-25リリース）** |
 | AvatarOptimizer (AAO) | 1.9.14 |
 | SDK | VRChat Avatars 3.0 (VRCSDK3) |
 | 旧SDK (VRCSDK2) | 廃止済み・アップロード不可 |
@@ -612,6 +612,7 @@ Unity側ツール（Meshia等）で削減しきれない場合、Blenderで直�
 | MA v1.18.7修正（2026-09-01） | **Mesh Cutterプレビューの表示不正を修正** / NaNimationの頂点重複処理を最適化 / リアクティブコンポーネントの非アニメーション状態の問題を解決 |
 | 新機能(SDK 3.10.6) | **ネイティブフェイストラッキング**（Unified Expressions/VRCFT互換）/ **Material Contacts**（Contactsからマテリアルプロパティへ直接書き込み）/ Advanced Parameters全ReceiverType対応 / 式パラメータのLerp Duration・Bit Width・Representation対応 / Constraints Smoothing Factor追加 / VRCRaycast v1.1（Playerレイヤーヒット対応） |
 | MA v1.19.0（2026-11-18） | **MA Reactive Move**（条件連動でオブジェクトのワールド位置・回転・スケールを別オブジェクトに合わせる）/ MA Parameters が ExpressionsParameter Advanced optionに対応 / MA Parameters プレフィックス機構が Contact Receiver 高度パラメータに対応 / Reactive Components を blend tree 方式に再設計（Animator性能向上）/ 無効化されたMA Menu Installerがメニューをインストールしてしまうバグ修正 / **互換性注意**: VRCFury 1.1373 より古いバージョンと共存不可（先にVRCFuryを更新すること） |
+| MA v1.19.1修正（2026-11-25） | **Reactive Componentアニメーターの深刻なパフォーマンス低下を修正**（#2229）/ MA Move Independently・MA Scale Adjusterプレビューの ArgumentException（負の長さ）による更新停止を修正（#2131）/ Reactive Componentの構造をダンプするデバッグ機能を追加（#2227） |
 
 出典（SDK 3.10.6情報）: https://creators.vrchat.com/releases/  
-出典（MA 1.19.0情報）: https://modular-avatar.nadena.dev/docs/changelog
+出典（MA 1.19.1情報）: https://modular-avatar.nadena.dev/docs/changelog

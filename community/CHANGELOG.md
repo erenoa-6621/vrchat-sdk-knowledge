@@ -4,6 +4,52 @@ VRChat SDK & Modular Avatar ナレッジベースの週次更新記録。
 
 ---
 
+## 2026-11-29
+
+### VRChat SDK（公式ドキュメント確認）
+
+- **SDK 3.10.6（安定版）**: 前回から変更なし（2026-10-30リリース済み）
+- PhysBoneページ: 新規変更なし
+- Contacts: 新規変更なし
+- Constraints: 変更なし
+- Playable Layers: 変更なし
+- Animator Parameters: 変更なし
+- 出典: https://creators.vrchat.com/releases/
+
+### Modular Avatar（公式ドキュメント確認）
+
+- **v1.19.1（安定版）リリース**: 2026-11-25（前回確認の v1.19.0 からパッチアップデート）
+
+  #### 追加
+  - **Reactive Componentデバッグダンプ機能追加**: RC の構造をダンプするデバッグ機能（#2227）
+
+  #### 修正
+  - **Reactive Componentアニメーターの深刻なパフォーマンス低下を修正**（#2229）: v1.19.0 の blend tree 方式再設計に起因する重大なパフォーマンス問題を解決
+  - **MA Move Independently・MA Scale Adjuster プレビューの ArgumentException 修正**（#2131）: 「負の長さ」エラーによりプレビューが更新されなくなる問題を修正
+
+  - 出典: https://modular-avatar.nadena.dev/docs/changelog
+
+### コミュニティTips
+
+- 新規の有用なTipsは確認できず（検索結果は既存エントリと重複のみ）
+
+### 更新ファイル一覧
+
+- `community/tips-tools.md`: バージョンテーブルをMA 1.19.1に更新、MA v1.19.1修正行を追加、最終更新日を2026-11-29に更新
+- `modular-avatar/overview.md`: 最終更新日を2026-11-29に更新
+- `community/CHANGELOG.md`: 2026-11-29 エントリを追加
+
+### 確認済み・変更なし
+
+- VRChat SDK 3.10.6（安定版）: 変更なし
+- PhysBone仕様: 変更なし
+- Contacts仕様: 変更なし
+- Constraints仕様（Smoothing Factor含む）: 変更なし
+- Playable Layers仕様: 変更なし
+- Animator Parameters（UserEyeTracking・UserFaceTracking含む）: 変更なし
+
+---
+
 ## 2026-11-22
 
 ### VRChat SDK（公式ドキュメント確認）
