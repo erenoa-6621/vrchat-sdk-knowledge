@@ -1,6 +1,6 @@
 # 便利ツール・アセット情報
 
-最終更新: 2026-12-06
+最終更新: 2026-12-13
 
 VRChatアバター制作を効率化するコミュニティツールとその用途。
 
@@ -587,11 +587,11 @@ Unity側ツール（Meshia等）で削減しきれない場合、Blenderで直�
 
 ## バージョン・互換性情報
 
-| 項目 | 現在の状況（2026-11-29時点） |
+| 項目 | 現在の状況（2026-12-13時点） |
 |------|---------------------------|
 | 推奨Unity | 2022.3.x LTS |
-| SDKバージョン（安定） | **3.10.6（2026-10-30リリース）** |
-| Modular Avatarバージョン（安定） | **1.19.3（2026-12-02リリース）** |
+| SDKバージョン（安定） | **3.10.7（2026-12-04リリース）** |
+| Modular Avatarバージョン（安定） | **1.19.5（2026-12-10リリース）** |
 | AvatarOptimizer (AAO) | 1.9.14 |
 | SDK | VRChat Avatars 3.0 (VRCSDK3) |
 | 旧SDK (VRCSDK2) | 廃止済み・アップロード不可 |
@@ -615,6 +615,9 @@ Unity側ツール（Meshia等）で削減しきれない場合、Blenderで直�
 | MA v1.19.1修正（2026-11-25） | **Reactive Componentアニメーターの深刻なパフォーマンス低下を修正**（#2229）/ MA Move Independently・MA Scale Adjusterプレビューの ArgumentException（負の長さ）による更新停止を修正（#2131）/ Reactive Componentの構造をダンプするデバッグ機能を追加（#2227） |
 | MA v1.19.2（2026-11-29） | **Reactive Componentsを独立レイヤー方式に戻す**（#2236、v1.19.0のblend tree方式を撤回）/ **MA Reactive Move** が SDK 3.10.6+ でVRChat ネイティブ constraint smoothing を使用するよう変更（#2240）/ 全Reactive Componentアクションが静的状態の場合のパラメータエラーを修正（#2238） |
 | MA v1.19.3（2026-12-02） | ReactiveComponentのエフェクトが、制御するObject Toggle全てがOFFになった後も適用され続けるバグを修正（#2242） |
+| 新機能(SDK 3.10.7) | **AI利用の開示**（AI Usage Disclosure）機能追加: ワールドアップロード時にAI使用状況の選択が必須（AI Assets / AI Code / Other AI / No AI）。AI Usage Details欄（任意、最大512文字）も追加 |
+| MA v1.19.4（2026-12-08） | Auto Valueを使用しているコントロールがない場合、手動値を設定するMA Menu ItemがMA Parametersのデフォルト値を変更してしまうバグを修正（#2257） |
+| MA v1.19.5（2026-12-10） | **MA Menu Itemの挙動を一部1.19.x以前に戻す**: ブール型パラメータにバインドされたMenu ItemはIs Defaultを無視して値1を設定しMA Parametersのデフォルト値を使用（1.18.x相当）。フロート型は1.19.x以降の挙動（Is Default考慮）を維持 |
 
-出典（SDK 3.10.6情報）: https://creators.vrchat.com/releases/  
-出典（MA 1.19.1〜1.19.3情報）: https://modular-avatar.nadena.dev/docs/changelog
+出典（SDK 3.10.6〜3.10.7情報）: https://creators.vrchat.com/releases/  
+出典（MA 1.19.1〜1.19.5情報）: https://modular-avatar.nadena.dev/docs/changelog

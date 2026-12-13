@@ -4,6 +4,63 @@ VRChat SDK & Modular Avatar ナレッジベースの週次更新記録。
 
 ---
 
+## 2026-12-13
+
+### VRChat SDK（公式ドキュメント確認）
+
+- **SDK 3.10.7（安定版）リリース**: 2026-12-04（前回確認の 3.10.6 からアップデート）
+
+  #### 新機能: AI利用の開示（AI Usage Disclosure）
+  - ワールドアップロード時にAI使用状況の選択が必須に
+  - SDK Control Panel のワールド説明欄下に「AI Usage」セクションが追加
+  - **選択肢**: AI Assets（テクスチャ・モデル・音声等にAI使用）/ AI Code（スクリプト・シェーダーにAI使用）/ Other AI（翻訳・テキスト・テスト等）/ No AI（生成AI不使用）
+  - **AI Usage Details**（任意・最大512文字）: AI使用方法の詳細説明欄
+  - 既存ワールドは選択後「Save Changes」が必要。新ビルドアップロードではタグは変わらない
+  - スクリプトアップロード（`IVRCSdkWorldBuilderApi`）: 未選択でも動作するが警告ログが出力される（将来はエラーになる予定）
+  - **注意**: 引き続き Unity 2022.3 を使用。Unity 6 へのアップグレード禁止
+  - 出典: https://creators.vrchat.com/releases/release-3-10-7
+
+- PhysBoneページ: 新規変更なし
+- Contacts（最終更新 2026-10-24）: 新規変更なし
+- Constraints（最終更新 2026-09-28）: 変更なし
+- Playable Layers（最終更新 2026-10-07）: 変更なし
+- Animator Parameters（最終更新 2026-11-05）: 変更なし
+- 出典: https://creators.vrchat.com/releases/
+
+### Modular Avatar（公式ドキュメントの確認）
+
+- **v1.19.4（安定版）リリース**: 2026-12-08（前回確認の v1.19.3 からパッチアップデート）
+
+  #### 修正
+  - **Auto Valueを使用しているコントロールが一つもない場合に、手動値を設定するMA Menu ItemがMA Parametersのデフォルト値を変更してしまうバグを修正**（#2257）
+
+- **v1.19.5（安定版）リリース**: 2026-12-10
+
+  #### 変更
+  - **MA Menu Itemの挙動を一部1.19.x以前に戻す**: ブール型パラメータ（MA Parameters または Expression Parameters で定義済み）にバインドされたメニュー項目は、Is Defaultを無視して値1を設定し、MA Parametersのデフォルト値を使用（1.18.x相当の挙動に戻す）。フロート型パラメータにバインドされたMenu Itemは、1.19.x以降の挙動（Is Default考慮）を維持
+
+  - 出典: https://modular-avatar.nadena.dev/docs/changelog
+
+### コミュニティTips
+
+- 新規の有用なTipsは確認できず（検索結果は既存エントリと重複のみ）
+
+### 更新ファイル一覧
+
+- `community/tips-tools.md`: バージョンテーブルをSDK 3.10.7・MA 1.19.5に更新、SDK 3.10.7 AI利用開示行・MA v1.19.4・MA v1.19.5リリース行を追加、最終更新日を2026-12-13に更新
+- `community/CHANGELOG.md`: 2026-12-13 エントリを追加
+
+### 確認済み・変更なし
+
+- VRChat SDK 3.10.7（安定版）: アバター向け仕様変更なし（ワールドアップロード向けAI開示機能のみ）
+- PhysBone仕様（Version 1.0/1.1、グローバルコライダー含む）: 変更なし
+- Contacts仕様（Advanced Parameters・Material Contacts含む）: 変更なし
+- Constraints仕様（Smoothing Factor含む）: 変更なし
+- Playable Layers仕様: 変更なし
+- Animator Parameters（UserEyeTracking・UserFaceTracking含む）: 変更なし
+
+---
+
 ## 2026-12-06
 
 ### VRChat SDK（公式ドキュメント確認）
