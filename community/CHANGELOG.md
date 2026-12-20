@@ -4,6 +4,22 @@ VRChat SDK & Modular Avatar ナレッジベースの週次更新記録。
 
 ---
 
+## 2026-12-20
+
+### VRChat SDK（公式ドキュメント確認）
+
+- SDK最新は 3.10.7（2026-12-04）のまま。新バージョンなし
+- Animator Parameters / Contacts / PhysBones ページ: 既存記載と差異なし
+
+### Modular Avatar
+
+- **v1.20.0（2026-12-17）**: `MA Native Facial Tracking` 追加 / VRCSDK 3.11.0-beta.1+ で MA Menu Item が最小ビット数を使用 / VRCSDK 3.11.0+ で Sync Parameter Sequence 機能を削除（#2260）/ 各種修正
+- **v1.20.1（2026-12-17）**: Blendshape Sync / Scale Adjuster のシーンビュープレビュー失敗を修正（#2273）
+- 出典: https://github.com/bdunderscore/modular-avatar/releases
+- `community/tips-tools.md` のバージョン表に追記
+
+---
+
 ## 2026-12-13
 
 ### VRChat SDK（公式ドキュメント確認）

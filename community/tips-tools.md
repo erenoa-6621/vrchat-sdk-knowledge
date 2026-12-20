@@ -1,6 +1,6 @@
 # 便利ツール・アセット情報
 
-最終更新: 2026-12-13
+最終更新: 2026-12-20
 
 VRChatアバター制作を効率化するコミュニティツールとその用途。
 
@@ -618,6 +618,9 @@ Unity側ツール（Meshia等）で削減しきれない場合、Blenderで直�
 | 新機能(SDK 3.10.7) | **AI利用の開示**（AI Usage Disclosure）機能追加: ワールドアップロード時にAI使用状況の選択が必須（AI Assets / AI Code / Other AI / No AI）。AI Usage Details欄（任意、最大512文字）も追加 |
 | MA v1.19.4（2026-12-08） | Auto Valueを使用しているコントロールがない場合、手動値を設定するMA Menu ItemがMA Parametersのデフォルト値を変更してしまうバグを修正（#2257） |
 | MA v1.19.5（2026-12-10） | **MA Menu Itemの挙動を一部1.19.x以前に戻す**: ブール型パラメータにバインドされたMenu ItemはIs Defaultを無視して値1を設定しMA Parametersのデフォルト値を使用（1.18.x相当）。フロート型は1.19.x以降の挙動（Is Default考慮）を維持 |
+| MA v1.20.0（2026-12-17） | **MA Native Facial Tracking** 追加（VRChatネイティブフェイストラッキング設定）/ VRCSDK 3.11.0-beta.1以降では MA Menu Item が必要最小ビット数を使用 / VRCSDK 3.11.0以降では Sync Parameter Sequence 機能を削除（VRChat側が名前でパラメータ同期するため、#2260）/ VRC Raycast ルート欠落・Mesh Cutter・Blendshape Syncプレビュー等の修正 |
+| MA v1.20.1（2026-12-17） | MA Blendshape Sync / MA Scale Adjuster の有効なバインディング・SkinnedMeshが無いアバターでシーンビュープレビューが失敗する問題を修正（#2273） |
 
 出典（SDK 3.10.6〜3.10.7情報）: https://creators.vrchat.com/releases/  
-出典（MA 1.19.1〜1.19.5情報）: https://modular-avatar.nadena.dev/docs/changelog
+出典（MA 1.19.1〜1.20.1情報）: https://modular-avatar.nadena.dev/docs/changelog
+出典（MA 1.20.x）: https://github.com/bdunderscore/modular-avatar/releases
